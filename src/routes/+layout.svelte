@@ -1,0 +1,14 @@
+<script>
+	import './layout.css';
+	import favicon from '$lib/assets/favicon.svg';
+	import Header from '$lib/Header.svelte';
+
+	let { children } = $props();
+</script>
+
+<svelte:head><link rel="icon" href={favicon} /></svelte:head>
+
+<Header />
+<main class="min-h-screen">
+	{@render children()}
+</main>
